@@ -3,4 +3,4 @@
 <P>$\color{#8D2151}\textsf{Sitting up = AFK (usually)}$</P>
 <P>$\color{#A02340}\textsf{You can always sit with me (rarely however I have 'Dniuf' means do not interact unless friends)}$</P>
 <P>$\color{#A82834}\textsf{DNC = DO NOT COPY}$</P>
-<P>$\color{#0D1117}\textsf{Feel free to interact - but don't get mad if I'm busy}$</P>
+<P>$\color{#E6A875}\textsf{Feel free to interact - but don't get mad if I'm busy}$</P>
